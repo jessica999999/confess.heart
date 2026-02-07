@@ -1,0 +1,7 @@
+{
+  "name": "Heartpulse 3D - Romantic AI Confession",
+  "description": "A high-performance 3D heart sculpture experience with AI hand gesture controls and pink-tech aesthetics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
